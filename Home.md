@@ -1,4 +1,3 @@
-![DEReK_banner_small](https://github.com/zachary-hawk/DEReK/assets/49620548/806f8ed0-42d6-40cc-ae5e-cc6f43076145)
 
 INTRODUCTION
 ============
